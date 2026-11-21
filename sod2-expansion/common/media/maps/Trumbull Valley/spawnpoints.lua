@@ -7,6 +7,6 @@ function SpawnPoints()
       { posX = 33654, posY = 2050, posZ = 0 },
       { posX = 33004, posY = 4750, posZ = 0 },
       { posX = 34554, posY = 6300, posZ = 0 },
-    }
+    },
   }
 end
