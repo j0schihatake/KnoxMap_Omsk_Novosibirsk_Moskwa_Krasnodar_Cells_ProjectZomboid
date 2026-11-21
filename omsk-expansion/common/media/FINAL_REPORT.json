@@ -1,0 +1,267 @@
+{
+  "layout": {
+    "maps": {
+      "Солнцевка и Водяное, Омская область": {
+        "cells": 252,
+        "extents": [
+          0,
+          75,
+          13,
+          92
+        ]
+      },
+      "Isilkul, Omsk Oblast": {
+        "cells": 168,
+        "extents": [
+          0,
+          63,
+          13,
+          74
+        ]
+      },
+      "Новосибирск, Новосибирская область": {
+        "cells": 1014,
+        "extents": [
+          14,
+          93,
+          50,
+          124
+        ]
+      },
+      "Краснодар, Краснодарский край": {
+        "cells": 837,
+        "extents": [
+          78,
+          0,
+          108,
+          26
+        ]
+      },
+      "Омск, Омская область": {
+        "cells": 930,
+        "extents": [
+          14,
+          63,
+          43,
+          93
+        ]
+      },
+      "Trumbull Valley": {
+        "cells": 930,
+        "extents": [
+          109,
+          0,
+          138,
+          30
+        ]
+      },
+      "Москва": {
+        "cells": 868,
+        "extents": [
+          46,
+          93,
+          76,
+          120
+        ]
+      }
+    },
+    "duplicate_cells": {},
+    "duplicate_count": 0,
+    "vanilla_contact": {
+      "Солнцевка и Водяное, Омская область": false,
+      "Isilkul, Omsk Oblast": true,
+      "Новосибирск, Новосибирская область": false,
+      "Краснодар, Краснодарский край": true,
+      "Омск, Омская область": true,
+      "Trumbull Valley": false,
+      "Москва": false
+    },
+    "contact_with_other_map": {
+      "Солнцевка и Водяное, Омская область": true,
+      "Isilkul, Omsk Oblast": true,
+      "Новосибирск, Новосибирская область": true,
+      "Краснодар, Краснодарский край": true,
+      "Омск, Омская область": true,
+      "Trumbull Valley": true,
+      "Москва": true
+    },
+    "connected_to_vanilla": {
+      "Солнцевка и Водяное, Омская область": true,
+      "Isilkul, Omsk Oblast": true,
+      "Новосибирск, Новосибирская область": true,
+      "Краснодар, Краснодарский край": true,
+      "Омск, Омская область": true,
+      "Trumbull Valley": true,
+      "Москва": true
+    },
+    "unconnected_maps": []
+  },
+  "maps": {
+    "Isilkul, Omsk Oblast": {
+      "map": "/home/j0schi/SteamLibrary/steamapps/common/ProjectZomboid/work/KnoxMap-dev/dist/omsk-expansion/common/media/maps/Isilkul, Omsk Oblast",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "cells": 168,
+      "spawns": 8,
+      "save_state": {
+        "map": "/home/j0schi/SteamLibrary/steamapps/common/ProjectZomboid/work/KnoxMap-dev/dist/omsk-expansion/common/media/maps/Isilkul, Omsk Oblast",
+        "cells": 168,
+        "rooms": 21578,
+        "buildings": 3817,
+        "state_bytes": 304915,
+        "world_reserve_bytes": 3168356,
+        "total_with_world_bytes": 3473271,
+        "buffer_bytes": 10485760,
+        "fraction": 0.3312,
+        "warning": false,
+        "estimate": "conservative-upper-bound; actual map_meta only grew to 3.46 MB in a tested save"
+      }
+    },
+    "Trumbull Valley": {
+      "map": "/home/j0schi/SteamLibrary/steamapps/common/ProjectZomboid/work/KnoxMap-dev/dist/omsk-expansion/common/media/maps/Trumbull Valley",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "cells": 930,
+      "spawns": 6,
+      "save_state": {
+        "map": "/home/j0schi/SteamLibrary/steamapps/common/ProjectZomboid/work/KnoxMap-dev/dist/omsk-expansion/common/media/maps/Trumbull Valley",
+        "cells": 930,
+        "rooms": 133,
+        "buildings": 60,
+        "state_bytes": 10150,
+        "world_reserve_bytes": 3168356,
+        "total_with_world_bytes": 3178506,
+        "buffer_bytes": 10485760,
+        "fraction": 0.3031,
+        "warning": false,
+        "estimate": "conservative-upper-bound; actual map_meta only grew to 3.46 MB in a tested save"
+      }
+    },
+    "Краснодар, Краснодарский край": {
+      "map": "/home/j0schi/SteamLibrary/steamapps/common/ProjectZomboid/work/KnoxMap-dev/dist/omsk-expansion/common/media/maps/Краснодар, Краснодарский край",
+      "ok": true,
+      "errors": [],
+      "warnings": [
+        "save-state estimate is above 90%; verify with a real save"
+      ],
+      "cells": 837,
+      "spawns": 8,
+      "save_state": {
+        "map": "/home/j0schi/SteamLibrary/steamapps/common/ProjectZomboid/work/KnoxMap-dev/dist/omsk-expansion/common/media/maps/Краснодар, Краснодарский край",
+        "cells": 837,
+        "rooms": 529924,
+        "buildings": 69834,
+        "state_bytes": 6912118,
+        "world_reserve_bytes": 3168356,
+        "total_with_world_bytes": 10080474,
+        "buffer_bytes": 10485760,
+        "fraction": 0.9613,
+        "warning": true,
+        "estimate": "conservative-upper-bound; actual map_meta only grew to 3.46 MB in a tested save"
+      }
+    },
+    "Москва": {
+      "map": "/home/j0schi/SteamLibrary/steamapps/common/ProjectZomboid/work/KnoxMap-dev/dist/omsk-expansion/common/media/maps/Москва",
+      "ok": true,
+      "errors": [],
+      "warnings": [
+        "save-state estimate is above 90%; verify with a real save"
+      ],
+      "cells": 868,
+      "spawns": 8,
+      "save_state": {
+        "map": "/home/j0schi/SteamLibrary/steamapps/common/ProjectZomboid/work/KnoxMap-dev/dist/omsk-expansion/common/media/maps/Москва",
+        "cells": 868,
+        "rooms": 908142,
+        "buildings": 44181,
+        "state_bytes": 10104527,
+        "world_reserve_bytes": 3168356,
+        "total_with_world_bytes": 13272883,
+        "buffer_bytes": 10485760,
+        "fraction": 1.2658,
+        "warning": true,
+        "estimate": "conservative-upper-bound; actual map_meta only grew to 3.46 MB in a tested save"
+      }
+    },
+    "Новосибирск, Новосибирская область": {
+      "map": "/home/j0schi/SteamLibrary/steamapps/common/ProjectZomboid/work/KnoxMap-dev/dist/omsk-expansion/common/media/maps/Новосибирск, Новосибирская область",
+      "ok": true,
+      "errors": [],
+      "warnings": [
+        "save-state estimate is above 90%; verify with a real save"
+      ],
+      "cells": 1014,
+      "spawns": 7,
+      "save_state": {
+        "map": "/home/j0schi/SteamLibrary/steamapps/common/ProjectZomboid/work/KnoxMap-dev/dist/omsk-expansion/common/media/maps/Новосибирск, Новосибирская область",
+        "cells": 1014,
+        "rooms": 624350,
+        "buildings": 54840,
+        "state_bytes": 7512932,
+        "world_reserve_bytes": 3168356,
+        "total_with_world_bytes": 10681288,
+        "buffer_bytes": 10485760,
+        "fraction": 1.0186,
+        "warning": true,
+        "estimate": "conservative-upper-bound; actual map_meta only grew to 3.46 MB in a tested save"
+      }
+    },
+    "Омск, Омская область": {
+      "map": "/home/j0schi/SteamLibrary/steamapps/common/ProjectZomboid/work/KnoxMap-dev/dist/omsk-expansion/common/media/maps/Омск, Омская область",
+      "ok": true,
+      "errors": [],
+      "warnings": [
+        "save-state estimate is above 90%; verify with a real save"
+      ],
+      "cells": 930,
+      "spawns": 8,
+      "save_state": {
+        "map": "/home/j0schi/SteamLibrary/steamapps/common/ProjectZomboid/work/KnoxMap-dev/dist/omsk-expansion/common/media/maps/Омск, Омская область",
+        "cells": 930,
+        "rooms": 542290,
+        "buildings": 53490,
+        "state_bytes": 6660610,
+        "world_reserve_bytes": 3168356,
+        "total_with_world_bytes": 9828966,
+        "buffer_bytes": 10485760,
+        "fraction": 0.9374,
+        "warning": true,
+        "estimate": "conservative-upper-bound; actual map_meta only grew to 3.46 MB in a tested save"
+      }
+    },
+    "Солнцевка и Водяное, Омская область": {
+      "map": "/home/j0schi/SteamLibrary/steamapps/common/ProjectZomboid/work/KnoxMap-dev/dist/omsk-expansion/common/media/maps/Солнцевка и Водяное, Омская область",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "cells": 252,
+      "spawns": 8,
+      "save_state": {
+        "map": "/home/j0schi/SteamLibrary/steamapps/common/ProjectZomboid/work/KnoxMap-dev/dist/omsk-expansion/common/media/maps/Солнцевка и Водяное, Омская область",
+        "cells": 252,
+        "rooms": 14070,
+        "buildings": 1562,
+        "state_bytes": 178642,
+        "world_reserve_bytes": 3168356,
+        "total_with_world_bytes": 3346998,
+        "buffer_bytes": 10485760,
+        "fraction": 0.3192,
+        "warning": false,
+        "estimate": "conservative-upper-bound; actual map_meta only grew to 3.46 MB in a tested save"
+      }
+    }
+  },
+  "save_state": {
+    "cells": 4999,
+    "rooms": 2640487,
+    "buildings": 227784,
+    "state_bytes": 31683894,
+    "world_reserve_bytes": 3168356,
+    "total_with_world_bytes": 34852250,
+    "buffer_bytes": 10485760,
+    "fraction": 3.3238,
+    "warning": true
+  }
+}

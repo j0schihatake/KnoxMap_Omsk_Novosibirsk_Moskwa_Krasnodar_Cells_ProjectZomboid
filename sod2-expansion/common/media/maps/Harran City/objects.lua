@@ -1,0 +1,3 @@
+function getObjectList()
+    return {}
+end

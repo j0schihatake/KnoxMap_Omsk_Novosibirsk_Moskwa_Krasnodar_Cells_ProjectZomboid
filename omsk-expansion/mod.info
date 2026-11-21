@@ -1,0 +1,8 @@
+name=Omsk Expansion
+id=OmskExpansion
+modversion=1.3.2
+versionMin=42.22
+versionMax=42.22
+description=Omsk, Isilkul, Krasnodar, Novosibirsk, Moscow and villages. Map data (c) OpenStreetMap contributors (ODbL).
+poster=poster.png
+require=Erikas_Tiles,PZBigBuffer
