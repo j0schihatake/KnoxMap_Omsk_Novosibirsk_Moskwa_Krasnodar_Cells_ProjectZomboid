@@ -126,5 +126,9 @@ function getObjectList()
   { name = "", type = "SpawnPoint", x = 38784, y = 9956, z = 0, width = 1, height = 1, properties = { Professions = "all" } },
   { name = "", type = "SpawnPoint", x = 36784, y = 7856, z = 0, width = 1, height = 1, properties = { Professions = "all" } },
   { name = "", type = "SpawnPoint", x = 40784, y = 11856, z = 0, width = 1, height = 1, properties = { Professions = "all" } },
+  { name = "", type = "Vegitation", x = 36352, y = 8704, z = 0, width = 256, height = 256 },
+  { name = "", type = "Forest", x = 36352, y = 8704, z = 0, width = 256, height = 256 },
+  { name = "", type = "DeepForest", x = 36352, y = 8704, z = 0, width = 256, height = 256 },
+  { name = "", type = "Nav", x = 38144, y = 9728, z = 0, width = 256, height = 256 },
   }
 end
