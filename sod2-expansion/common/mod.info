@@ -1,8 +1,8 @@
 name=State of Decay 2 Maps
 id=SoD2Maps
-modversion=0.1.0
+modversion=0.7.1
 versionMin=42.22
 versionMax=42.22
-description=Four State of Decay 2-inspired regions with hand-authored bases and landmarks. No copyrighted game assets. Requires the Omsk Expansion map pack to connect at x=139.
+description=Nine hand-authored regions: Trumbull Valley, Meagher Valley, Drucker County, Cascade Hills, Providence Ridge, Danforth (Lifeline), Harran City, The Following countryside and Dread Dawn quarantine city. Requires Omsk Expansion and PZBigBuffer.
 poster=poster.png
-require=OmskExpansion
+require=PZBigBuffer,OmskExpansion
